@@ -6,9 +6,9 @@ Read [VPK Basics](https://github.com/robbyz512/dota2-minify/wiki/Dota2-Modding-T
 In Minify mods are the folders you find in your "mods" directory. Every mod in Minify uses this structure.
 ```
 ExampleMod
-│   files
-│   blacklist.txt
-|   styling.txt    
+   files
+   blacklist.txt
+   styling.txt    
 ```
 ***
 ## files 
