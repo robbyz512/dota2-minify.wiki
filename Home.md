@@ -1,1 +1,1 @@
-Welcome to the dota2-minify wiki!
+This wiki is under construction.
