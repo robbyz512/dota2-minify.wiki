@@ -79,7 +79,7 @@ This wiki is still under development.
     </tr>
     <tr>
       <td>Developer</td>
-      <td>Developer</td>
+      <td>developer</td>
       <td>Lets you load in your own dota2 mods or other peoples mods.</td>
     </tr>
 </table>
