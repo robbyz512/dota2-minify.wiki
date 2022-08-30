@@ -59,6 +59,7 @@ panorama\styles\hud\dota_hud_top_bar @@ DOTATopBar{ui-scale: 75%;} #TimeOfDay{ui
 ***
 
 # Create your first mod Tutorial
+This wiki is still under development.
 
 # Compiling Minify
 
