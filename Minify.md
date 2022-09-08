@@ -1,5 +1,3 @@
-This wiki is still under development.
-
 # File Structure
 Read [VPK Basics](https://github.com/robbyz512/dota2-minify/wiki/Dota2-Modding-Tutorials#vpk-basics) first. You should understand what steam file extensions look like and what the VPK folder is.
 
@@ -59,7 +57,7 @@ panorama\styles\hud\dota_hud_top_bar @@ DOTATopBar{ui-scale: 75%;} #TimeOfDay{ui
 ***
 
 # Create your first mod Tutorial
-This wiki is still under development.
+This section is under construction. :construction
 
 # Compiling Minify
 
