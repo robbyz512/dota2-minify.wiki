@@ -2,7 +2,7 @@
 # NoBling
 https://github.com/No-Bling/DOTA
 
-NoBling is a modding tool to remove cosmetic items from the game. It's not updated anymore but still working to remove 99% of cosmetic items, I didn't include it in my patcher because it gives errors if dota2 updates making you use the tool again. You can install it alongside Minify though.
+NoBling is a modding tool to remove cosmetic items from the game. It's not updated anymore but still working to remove 99% of cosmetic items, I didn't include it in my patcher because it gives errors if dota2 updates making you use the tool again. You can install it alongside Minify if you want.
 
 # ReShade
 This section is under construction. 🚧 
