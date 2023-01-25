@@ -31,6 +31,10 @@ Drag your vpk file into `dota_modz` folder and name the vpk file "pak01_dir.vpk"
 
 Done.
 
+## You can have as many vpk files as you want if you name them numerically like below.
+
+![](https://i.imgur.com/MSk5Dm7.jpg)
+
 ## How to decompile and recompile
 ## Panorama 
 ## VConsole
