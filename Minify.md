@@ -63,7 +63,7 @@ This section is under construction. :construction:
 
 I recommend [Nuitka](https://nuitka.net/) since it makes one file executables very fast for python.
 
-`Python 3.10.6`
+`Python 3.11.5`
 
 `pip install -r requirements.txt`
 
