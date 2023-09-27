@@ -61,27 +61,6 @@ This section is under construction. :construction:
 
 # Compiling Minify
 
-<table>
-  <thead>
-    <tr>
-      <th>Instance</th>
-      <th>Branch</th>
-      <th>Description</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Stable</td>
-      <td>stable</td>
-      <td>If you don't want to develop mods and don't want to help develop Minify then use this.</td>
-    </tr>
-    <tr>
-      <td>Developer</td>
-      <td>developer</td>
-      <td>Lets you load in your own dota2 mods or other peoples mods.</td>
-    </tr>
-</table>
-
 I recommend [Nuitka](https://nuitka.net/) since it makes one file executables very fast for python.
 
 `Python 3.10.6`
