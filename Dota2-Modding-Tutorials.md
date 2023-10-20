@@ -15,7 +15,7 @@ Rename your other vpk file to "pak02_dir.vpk" and drop it in that folder
 
 Done.
 
-## You can have as many vpk files as you want if you name them numerically like below.
+You can have as many vpk files as you want if you name them numerically like below.
 
 ![](https://i.imgur.com/MSk5Dm7.jpg)
 
