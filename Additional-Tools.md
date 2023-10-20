@@ -1,4 +1,3 @@
-**:construction: This page is under construction. :construction:**
 # NoBling
 https://github.com/No-Bling/DOTA
 
@@ -12,10 +11,6 @@ NoBling is a modding tool to remove cosmetic items from the game. It's not updat
 
 - Note when you use NoBling and dota2 updates you sometimes get a `CDOTAEventSchema::Initialize()` error. You have to run NoBling again and repeat above steps again to fix it. For that reason I didn't integrate NoBling into Minify.
 
-# ReShade
-This section is under construction. 🚧 
 # Autoexec.cfg
-This section is under construction. :construction:
-# Notepad++
 This section is under construction. :construction:
 
