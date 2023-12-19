@@ -67,6 +67,6 @@ I recommend [Nuitka](https://nuitka.net/) since it makes one file executables ve
 
 `pip install -r requirements.txt`
 
-`python -m nuitka  --onefile --enable-plugin=tk-inter --windows-disable-console --windows-icon-from-ico=bin/images/favicon.ico gui.pyw`
+`python -m nuitka --mingw64 --enable-plugin=tk-inter --windows-disable-console --include-module=helper --include-module=mpaths --include-module=validatefiles --windows-icon-from-ico=bin/images/favicon.ico --standalone gui.pyw`
 
 Extract files from decompiler.zip into project
