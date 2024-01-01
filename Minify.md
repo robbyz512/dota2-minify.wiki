@@ -61,7 +61,7 @@ This section is under construction. :construction:
 
 # Compiling Minify
 
-I recommend [Nuitka](https://nuitka.net/) since it makes one file executables very fast for python.
+I recommend [Nuitka](https://nuitka.net/) you can also use pyinstaller.
 
 `Python 3.11.5`
 
