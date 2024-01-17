@@ -1,5 +1,10 @@
 **:construction: This page is under construction. :construction:**
 
+If you are interested in learning to mod dota2 the way I learned and recommend is by learning to create custom arcade maps. Nearly everything you learn there will apply to modding the dota2 map. 
+https://moddota.com/
+
+[Join our Discord](https://discord.gg/2YDnqpbcKM) if you need help.
+
 ## Dota2 Workshop Tools
 https://developer.valvesoftware.com/wiki/Dota_2_Workshop_Tools
 
