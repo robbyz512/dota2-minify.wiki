@@ -67,10 +67,16 @@ I plan to improve the developer experience in the future but for now we struggle
 
 I recommend [Nuitka](https://nuitka.net/) you can also use pyinstaller.
 
-`Python 3.11.5`
+1. [Download Python 3.11.5](https://www.python.org/downloads/release/python-3115/)
+
+2. Install requirements
 
 `pip install -r requirements.txt`
 
+3. Create executable
+
 `python -m nuitka --mingw64 --enable-plugin=tk-inter --windows-disable-console --include-module=helper --include-module=mpaths --include-module=validatefiles --windows-icon-from-ico=bin/images/favicon.ico --standalone gui.pyw`
 
-Extract files from decompiler.zip into project
+4. Extract files from decompiler.zip into project
+
+5. Run Minify.exe
