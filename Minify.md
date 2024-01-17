@@ -40,7 +40,7 @@ Adding >> **at the beginning** will blacklist everything in a folder in the VPK.
 
 ***
 ## styling.txt
-Apply your own custom CSS to the panorama and any other .vcss files steam uses. [Read the Panorama guide](https://github.com/nen2a/testing/wiki/Dota2-Modding-Tutorials#panorama)
+Apply your own custom CSS to the panorama and any other .vcss files steam uses. [Valve Panorama Wiki](https://developer.valvesoftware.com/wiki/Dota_2_Workshop_Tools/Panorama)
 
 ### Example
 ```
@@ -56,8 +56,12 @@ panorama\styles\hud\dota_hud_top_bar @@ DOTATopBar{ui-scale: 75%;} #TimeOfDay{ui
 
 ***
 
-# Create your first mod Tutorial
-This section is under construction. :construction:
+# Adding your mod
+To add your mod to Minify so you can patch with it.
+1. Create a folder in "dota2-minify/mods" for example "MyMod"
+2. Open [mpaths.py](https://github.com/robbyz512/dota2-minify/blob/1bf60070fd5c76e6615d7d9e2c8cc4718c6ab5ca/mpaths.py#L76) and add "MyMod" to one of the items in "enabled_mods"
+
+I plan to improve the developer experience in the future but for now we struggle. Message me on discord if you are stuck.
 
 # Compiling Minify
 
