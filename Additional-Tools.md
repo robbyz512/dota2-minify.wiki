@@ -11,6 +11,35 @@ NoBling is a modding tool to remove cosmetic items from the game. It's not updat
 
 - Note when you use NoBling and dota2 updates you sometimes get a `CDOTAEventSchema::Initialize()` error. You have to run NoBling again and repeat above steps again to fix it. For that reason I didn't integrate NoBling into Minify.
 
-# Autoexec.cfg
-This section is under construction. :construction:
+# CFG Files
+
+## Executing
+1. In dota2 options go to Hotkeys > Advanced Hotkeys and bind a key to "Console"
+2. Open Console then to execute a CFG file type "exec myfile.cfg" or whatever your cfg file is named
+
+## autoexec.cfg
+
+[My CFG](https://github.com/robbyz512/dota2-minify/blob/stable/bin/misc-scripts/autoexec.cfg)
+
+an autoexec.cfg is executed automatically on game start, you only need to execute it once. 
+
+1. Navigate to dota 2 beta\game\dota\cfg
+2. Create a file called autoexec.cfg
+3. [List of Console Commands](https://dota2.fandom.com/wiki/List_of_Console_Commands)
+
+## hidehud.cfg
+Hides the HUD, it's useful for recording videos and taking screenshots
+
+[hidehud.cfg](https://github.com/robbyz512/dota2-minify/blob/stable/bin/misc-scripts/hidehud.cfg)
+
+# Autohotkey 
+You can rebind and create macros with autohotkey, 
+
+Rebind alt to spacebar
+[rebind.ahk](https://github.com/robbyz512/dota2-minify/blob/stable/bin/misc-scripts/rebind.ahk)
+- Enter key toggles it on/off so it's disabled while chatting
+- Numpad5 toggles it on/off also
+
+
+
 
