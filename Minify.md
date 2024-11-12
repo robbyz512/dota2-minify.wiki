@@ -80,3 +80,44 @@ I recommend [Nuitka](https://nuitka.net/) you can also use pyinstaller.
 4. Extract files from decompiler.zip into project
 
 5. Run Minify.exe
+
+# Using Minify with a different language in dota2
+
+1. Go to your Steam Launch Options --> https://imgur.com/KTfqXUg
+2. For example if you want Spanish set your launch option to "-language spanish"
+3. Navigate to `Steam\steamapps\common\dota 2 beta\game\dota_minify`
+4. Copy the `pak01_dir.vpk` file into `Steam\steamapps\common\dota 2 beta\game\dota_spanish`
+
+You must also have the language pack installed in Windows.
+
+## Valid Languages
+
+| Language                                | Name        |
+|-----------------------------------------|-------------|
+| 한국어 (Korean)                         | koreana     |
+| 简体中文 (Simplified Chinese)           | schinese    |
+| 繁體中文 (Traditional Chinese)          | tchinese    |
+| Português Brasileiro (Brazilian Portuguese) | brazilian  |
+| Español latinoamericano (Latin American Spanish) | latam   |
+| Русский (Russian)                       | russian     |
+| Español (Spanish)                       | spanish     |
+| Français (French)                       | french      |
+| Italiano (Italian)                      | italian     |
+| Deutsch (German)                        | german      |
+| Ελληνικά (Greek)                        | greek       |
+| ไทย (Thai)                              | thai        |
+| 日本語 (Japanese)                       | japanese    |
+| Português (Portuguese)                  | portuguese  |
+| Polski (Polish)                         | polish      |
+| Dansk (Danish)                          | danish      |
+| Nederlands (Dutch)                      | dutch       |
+| Suomi (Finnish)                         | finnish     |
+| Norsk (Norwegian)                       | norwegian   |
+| Svenska (Swedish)                       | swedish     |
+| Čeština (Czech)                         | czech       |
+| Magyar (Hungarian)                      | hungarian   |
+| Română (Romanian)                       | romanian    |
+| Български (Bulgarian)                   | bulgarian   |
+| Türkçe (Turkish)                        | turkish     |
+| Українська (Ukrainian)                  | ukrainian   |
+| Tiếng Việt (Vietnamese)                 | vietnamese  |
