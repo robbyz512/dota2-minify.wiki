@@ -67,7 +67,7 @@ I plan to improve the developer experience in the future but for now we struggle
 
 I recommend [Nuitka](https://nuitka.net/) you can also use pyinstaller.
 
-1. [Download Python 3.11.5](https://www.python.org/downloads/release/python-3115/)
+1. [Download Python 3.12.7](https://www.python.org/downloads/release/python-3127/)
 
 2. Install requirements
 
