@@ -13,8 +13,9 @@ if pak02_dir.vpk already exists you can just rename it to pak03_dir.vpk
 # CFG Files
 
 ## Executing
-1. In dota2 options go to Hotkeys > Advanced Hotkeys and bind a key to "Console"
-2. Open Console then to execute a CFG file type "exec myfile.cfg" or whatever your cfg file is named
+1. Add -console to dota2 launch options in Steam.
+2. In dota2 options go to Hotkeys > Advanced Hotkeys and bind a key to "Console"
+3. Open Console then to execute a CFG file type "exec myfile.cfg" or whatever your cfg file is named
 
 ## autoexec.cfg
 
