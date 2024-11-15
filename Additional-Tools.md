@@ -1,15 +1,11 @@
-# NoBling
+# No Bling alternative
 https://github.com/No-Bling/DOTA
 
-NoBling is a modding tool to remove cosmetic items from the game. It's not updated anymore but still working to remove 99% of cosmetic items, I didn't include it in my patcher because it gives errors if dota2 updates making you use the tool again. You can install it alongside Minify if you want.
+NoBling is a tool to change all the skins to default in Dota2. But since it uses scripts folder it does not work when using -language launch option, you have to bypass VAC to use it now and we don't do stuff like that in this project. 
 
-1. Run NoBling and patch mods you want
-2. Go to `Steam\steamapps\common\dota 2 beta\game\dota_tempcontent`
-3. Rename "pak01_dir.vpk" to "pak02_dir.vpk"
-4. Move `pak02_dir.vpk" into "Steam\steamapps\common\dota 2 beta\game\dota_minify`
-5. Done. 
+As an alternative you can use this (400mb) VPK that sets almost all skins to default. It's a work in progress, follow progress on #community-mods on discord.
 
-- Note when you use NoBling and dota2 updates you sometimes get a `CDOTAEventSchema::Initialize()` error. You have to run NoBling again and repeat above steps again to fix it. For that reason I didn't integrate NoBling into Minify.
+
 
 # CFG Files
 
