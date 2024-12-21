@@ -5,7 +5,7 @@ NoBling is a tool to change all the skins to default in Dota2. But since it uses
 
 As an alternative you can use this (400mb) VPK that sets almost all skins to default. It's a work in progress, follow progress on #community-mods on discord.
 
-1. Download https://www.mediafire.com/file/6f64bjas4l8jnwy/Default+Skins.zip/file
+1. Join Discord and download the latest zip file https://discord.com/channels/984169062735151174/1311143842631909408
 2. Extract pak02_dir.vpk to Steam\steamapps\common\dota 2 beta\game\dota_minify
 
 if pak02_dir.vpk already exists you can just rename it to pak03_dir.vpk
