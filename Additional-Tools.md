@@ -32,14 +32,6 @@ Hides the HUD, it's useful for recording videos and taking screenshots
 
 [hidehud.cfg](https://github.com/robbyz512/dota2-minify/blob/stable/bin/misc-scripts/hidehud.cfg)
 
-# Autohotkey 
-You can rebind and create macros with [AutoHotKey](https://www.autohotkey.com/docs/v1/), 
-
-Rebind alt to spacebar
-[rebind.ahk](https://github.com/robbyz512/dota2-minify/blob/stable/bin/misc-scripts/rebind.ahk)
-- Enter key toggles it on/off so it's disabled while chatting
-- Numpad5 toggles it on/off also
-
 
 
 
